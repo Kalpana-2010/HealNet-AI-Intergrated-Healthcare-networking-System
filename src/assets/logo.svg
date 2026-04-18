@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     height="100"
+     width="auto"
+     viewBox="0 0 800 180"
+     preserveAspectRatio="xMinYMid meet">
+
+  <text x="30"
+        y="120"
+        fill="#5a3ca5ff"
+        font-family="Poppins, Segoe UI, Arial, sans-serif"
+        font-size="140"
+        font-weight="800"
+        letter-spacing="10">
+    HEALNET
+  </text>
+</svg>
